@@ -10,7 +10,7 @@
 4. Best practice for changing/correcting answer if fails logic check (but can be auto-corrected from data, no need for human input) and keeping track of changes
 * If raw Qualtrics data = level 0 (unprocessed), Level 1a =  tidied data (workable format for analysis), titles verified and junk entries removed (e.g. testing Qualtrics survey), otherwise uncorrected.
 * Level 1b = Flagging added, answers not corrected
-* Level 1c = Answers modified, flagging preserved, QA note col for changes made added
+* Level 2 = Answers modified, flagging preserved, QA note col for changes made added
 * Could have col to indicate whether answer auto-corrected or human-reviewed?
 
 ### Logic checks/flags added
@@ -38,3 +38,11 @@ x. Add flag for comments in notes that needs class consensus
 
 + When paper is on ecosystem *disservice* provider (so far only 1 as of 4/12/2020)
 > "*Difficult to fill in the table because the Emerald Ash Borer is not an ESP (it is an invasive species). the relationship was negative though and strongest after a 5 year lag*"
+
+### Questions for class from data cleaning
+1. What to do with 16 unsure-exclude cases? (16 as of 4/12/2020)
+2. Issues from notes:
+* Ecosystem -- where to put peri-urban? lab? urban simulated in rural?
+* Methods/GenInfo -- are we calling NZ Australia or Oceania? how are we classing meta-analyses? or parameters pulled from lit/published data used?
+* Scale question has a TON of notes to go through.. leave for Grant to troubleshoot?
+
