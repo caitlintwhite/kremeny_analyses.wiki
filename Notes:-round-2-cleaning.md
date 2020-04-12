@@ -7,6 +7,34 @@
 
 3. What to do with information in optional text answers for question and final notes question?
 
+4. Best practice for changing/correcting answer if fails logic check (but can be auto-corrected from data, no need for human input) and keeping track of changes
+* If raw Qualtrics data = level 0 (unprocessed), Level 1a =  tidied data (workable format for analysis), titles verified and junk entries removed (e.g. testing Qualtrics survey), otherwise uncorrected.
+* Level 1b = Flagging added, answers not corrected
+* Level 1c = Answers modified, flagging preserved, QA note col for changes made added
+* Could have col to indicate whether answer auto-corrected or human-reviewed?
 
 ### Logic checks/flags added
 1. Exclude: "Yes" answered in one of the Q3 exclusion questions
+* A few papers noted exclude for social dimensions/valuation in final note (Q's 3b and 3c not made yes, but had they been likely would have answered "Yes" to 3b
+
+x. Multi-scale screening
+* Check notes for instructions to remove answers (not possible to uncheck answers, so reviewer might have put notes in Q9 notes OR final survey notes)
+
+x. Add flag for comments in notes that needs class consensus
+* e.g. when reviewer unsure whether paper should have been included because speaks more to social dimensions, valuation, a model/method (i.e. probably should have been excluded in round 1)
+
+### Gleaned from note-screening (discuss before data analysis)
++ Q12: no place to record geographic predictor/explanatory vars (e.g. latitude -- person included in "Environmental)
++ Q12: no place to record time as predictor variable 
++ general: paper more focused on introducing new model/method but output/demo DOES quantify ES's by predictor variables
++ metrics/output that can't be mapped onto Q12: e.g. variance partitioning of metrics that explain ES provisioning, wall-to-wall maps, from notes: 
+> Ex1: "*Really difficult paper to code, it doesn't fit our structure very well. They had two models, one for the lake ecology and one for the management practices. The two models were linked, such that lake ecology influenced management and vice versa. Neither had 'response variables' as they were exploring the stability of the state of the system. Cool feedbacks example, but complicated modeling and they didn't actually measure services in the way we were expecting.*"
+
+> Ex2: "*lots of the drivers were only shown in CCA plot so hard to determine driver-service/function directionality*"
+
+> Ex3: "*This paper didn't really have \"response variables\". Instead they looked at people's perceptions of services in urban parks, so everything was qualitative/descriptive. Wasn't sure how to express this in the big table!*"
+
+> Ex4: "*very hard to code- answers to survey about forest recovery's impact on water purification*"
+
++ When paper is on ecosystem *disservice* provider (so far only 1 as of 4/12/2020)
+> "*Difficult to fill in the table because the Emerald Ash Borer is not an ESP (it is an invasive species). the relationship was negative though and strongest after a 5 year lag*"
