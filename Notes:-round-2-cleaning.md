@@ -40,9 +40,23 @@ x. Add flag for comments in notes that needs class consensus
 > "*Difficult to fill in the table because the Emerald Ash Borer is not an ESP (it is an invasive species). the relationship was negative though and strongest after a 5 year lag*"
 
 ### Questions for class from data cleaning
-1. What to do with 16 unsure-exclude cases? (16 as of 4/12/2020)
-2. Issues from notes:
-* Ecosystem -- where to put peri-urban? lab? urban simulated in rural?
-* Methods/GenInfo -- are we calling NZ Australia or Oceania? how are we classing meta-analyses? or parameters pulled from lit/published data used?
-* Scale question has a TON of notes to go through.. leave for Grant to troubleshoot?
+1. What to do with 16 unsure-exclude cases [Q3]? (16 as of 4/12/2020, *see qa_figs for review*)
+2. Issues from questions with notes:
+* Q4: Ecosystem -- where to put peri-urban? lab? urban simulated in rural? wetland/riparian? microcosm or simulated ecosystem? greenhouse, greenroof? silvo-pastoral? agroforestry? "human communities"? (*see qa_figs for review*)
+* Q6: Methods/GenInfo -- are we calling NZ Australia or Oceania? how are we classing meta-analyses? or parameters pulled from lit/published data used? (*wrote out methodsnotes csv for review*)
+* Scale question has a TON of notes to go through.. needs team review..
+> Ex1: "I don't think this Q is relevant for this paper, they used data from a wide variety of sources and looked at entire species ranges"
+
+> Ex2: "had to calculate number of plots as 6 trays per site (total of 18 siteS) = 108; plots (trays) were only 0.44m2 but there is no bin here"
+
+> Ex3: "Confusing to report via table; there were originally 18 total sites between 2000 and 280000km2; For 13 of these chinook sites, they then aggregated sites spatially into six larger sites (70000 - 670000km2) and looked at both the smaller and larger scales." 
+
+> Ex4:  "Completely a simulation. No actual plots."
+
+> Ex5: "729m2 plots (called 'sites' in the paper) across a stretch of the James River. Total area of the stretch was not specified, but pre-study sampling to designate sites covered a 6.7km2 area of shoreline. Multiple spatial scales of a human driver (land development) are considered, but NOT multiple spatial scales of the EF/ES response."
+
+* What to do with studies that noted area less than 1m^2? Did people note this consistently?
+> Ex1: "****Plots are LESS than 1m2 in size (0.5625m2) but marked as smallest option here; 24 sampling transects x 5 plots per transect = 120 plots "  
+
+* How do we intend used of Q8, MultiScale (Yes/No).. if multiple levels of sites or plots indicated? if study had both plots and sites (okay to have one level of each)? Or if connectivity noted?
 
