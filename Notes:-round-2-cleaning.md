@@ -23,6 +23,9 @@ x. Multi-scale screening
 x. Add flag for comments in notes that needs class consensus
 * e.g. when reviewer unsure whether paper should have been included because speaks more to social dimensions, valuation, a model/method (i.e. probably should have been excluded in round 1)
 
+x. ESP biotic driver x ESP types selected x Kremen Topics (ESP and/or Community Structure)
+
+
 ### Gleaned from note-screening (discuss before data analysis)
 + Q12: no place to record geographic predictor/explanatory vars (e.g. latitude -- person included in "Environmental)
 + Q12: no place to record time as predictor variable 
@@ -60,3 +63,4 @@ x. Add flag for comments in notes that needs class consensus
 
 * How do we intend used of Q8, MultiScale (Yes/No).. if multiple levels of sites or plots indicated? if study had both plots and sites (okay to have one level of each)? Or if connectivity noted?
 
+* Accordance between Q12, Q13 and Q14: e.g. ESP biotic driver x ESP types selected x Kremen Topics (ESP and/or Community Structure); if environmental variables entered, but Kremen T3 (env) not checked? [or vice versa]; if multiscale checked yes [or time dimensions entered], but KT4 (scale) not checked [or vice versa]?
