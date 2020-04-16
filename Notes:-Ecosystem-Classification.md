@@ -13,3 +13,6 @@ Keywords to flag:
 * Watershed
 * Fen
 * Meadow (double check wet meadow)
+
+
+base code ex: grepl(“basin|catchm|rip*|wetl”, x, ignore.case = T)  
