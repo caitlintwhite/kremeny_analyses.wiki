@@ -5,9 +5,11 @@ CW will initially code and IS will work now work further on keyword searching al
 
 Keywords to flag:
 * terrestrial-riparian (water basin)
+* Riparian
 * Riparian Zone
 * Wetland
 * Catchment
 * Basin 
+* Watershed
 * Fen
 * Meadow (double check wet meadow)
