@@ -64,3 +64,30 @@ x. ESP biotic driver x ESP types selected x Kremen Topics (ESP and/or Community 
 * How do we intend used of Q8, MultiScale (Yes/No).. if multiple levels of sites or plots indicated? if study had both plots and sites (okay to have one level of each)? Or if connectivity noted?
 
 * Accordance between Q12, Q13 and Q14: e.g. ESP biotic driver x ESP types selected x Kremen Topics (ESP and/or Community Structure); if environmental variables entered, but Kremen T3 (env) not checked? [or vice versa]; if multiscale checked yes [or time dimensions entered], but KT4 (scale) not checked [or vice versa]?
+
+
+## Document emailed + written corrections
+6/24/20, Tim emailed CTW his corrections for single-reviewed papers
+
+6/30/20, Aislyn re: missing other driver --
+Thanks for this note! I just revisited my outstanding paper ('Other' driver). I don't know if that was an accident, but it looks like they just looked at different climate scenarios and land cover changes. What is the best way to adjust that response, since neither are really an 'Other'.
+
+*CTW will remove "Other" as an env driver in the code. Climate and land use/land cover are already checked as drivers.*
+
+7/2/20, Nick emailed CTW corrections for TM and CK single-reviewed papers
+
+7/2/20, Grant re: inconsistent double review answers --
+Aislyn and I went through our double review inconsistencies, and attached is a .csv for the two papers we wanted to make changes to. For the other papers (three titles below), we can just accept Aislyn’s answers for all of the questions. Sierra had said that she would go through our one shared paper, so I don’t have anything on that one right now.
+
+Titles to accept Aislyn’s answers:
+- An analysis of trade-offs between multiple ecosystem services and stakeholders linked to land use and water quality management in the Great Barrier Reef, Australia
+- Applying network theory to prioritize multispecies habitat networks that are robust to climate and land-use change
+- When things don't add up: quantifying impacts of multiple stressors from individual metabolism to ecosystem processing
+
+CSV attached with two papers’ edits.
+
+
+7/7/20, Aislyn re: inconsistent double review answers -- 
+I just finished working through inconsistencies with my double reviews with Anna. The final answer column for these papers is in this csv (also in the outstanding review folder under the same name). I worked with Grant last week to go through our double reviews, but let me know if you need those from me as well! 
+
+7/10/20, LD emailed CTW corrections for missing other driver
