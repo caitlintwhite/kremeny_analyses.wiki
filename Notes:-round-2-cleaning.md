@@ -91,3 +91,15 @@ CSV attached with two papers’ edits.
 I just finished working through inconsistencies with my double reviews with Anna. The final answer column for these papers is in this csv (also in the outstanding review folder under the same name). I worked with Grant last week to go through our double reviews, but let me know if you need those from me as well! 
 
 7/10/20, LD emailed CTW corrections for missing other driver
+
+7/29/20, JL re: inconsistent double review answers --
+I have corrections for the more important questions. Was going to follow up on one I wasn't sure about at the meeting today, but maybe I can just attach anyway and ask real quick... 
+
+First one highlighted in yellow is one where I put Atlantic and Pacific for study system but Tim selected 'Global marine'.. couldn't find anything in the guide about the criteria there, so curious what would be consistent.
+
+Second one highlighted in yellow is one that I checked and decided neither Tim or I had all the right answers checked... so I put a new combined answer in there.
+
+All the green rows are the paired answers that I checked. All the other rows I did not check... basically, I skipped everything related to the giant ES - Driver table, I just haven't had time to go through all of those, and I figured (As we talked about) that they were less critical due to the fact that they are a lot of ES wording, ES/EF questions and +/- questions that we won't use, etc....
+Would it be fine to just use all my answers for those?
+
+*CTW: will defer to JL's answers in Q12, will compare Pac/Atl vs. marine to how others answers "global marine" (there are only 3 other papers) and select final answer accordingly, will incorporate JL's reviewed "green row" answers to final dataset*
