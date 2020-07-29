@@ -103,3 +103,12 @@ All the green rows are the paired answers that I checked. All the other rows I d
 Would it be fine to just use all my answers for those?
 
 *CTW: will defer to JL's answers in Q12, will compare Pac/Atl vs. marine to how others answers "global marine" (there are only 3 other papers) and select final answer accordingly, will incorporate JL's reviewed "green row" answers to final dataset*
+
+7/29/20, LD re: inconsistent double review answers--
+Use Laura's answers for: 
+- Using citizen scientists to measure an ecosystem service nationwide
+- Global evidence of positive impacts of freshwater biodiversity on fishery yields [LAURA TO CHECK THE # of YEARS]
+
+Use Tim's answers for:
+ Abundance of urban male mosquitoes by green infrastructure types: implications for landscape design and vector management  -- Except, I think that it studied habitat (green roof) versus multiple ESPs since its control of mosquitoes VIA green roof. 
+There are couple other papers still though... there were two cases where we had different # of years, so I feel like we need to check that, since that's an objective Q. 
