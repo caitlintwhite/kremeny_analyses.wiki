@@ -107,8 +107,12 @@ Would it be fine to just use all my answers for those?
 7/29/20, LD re: inconsistent double review answers--
 Use Laura's answers for: 
 - Using citizen scientists to measure an ecosystem service nationwide
-- Global evidence of positive impacts of freshwater biodiversity on fishery yields [LAURA TO CHECK THE # of YEARS]
+- Global evidence of positive impacts of freshwater biodiversity on fishery yields [LAURA TO CHECK THE # of YEARS] 
+> *CTW checked-- it's Laura's answer +10yrs.. not straightforward.. main text says they calculated yields based on period 2001-2010 [falls in Tim's 6-10yr answer], but supplement says for variance analysis they looked at years 1981-2010.. so going with LD's answer of 10+ years since they did consider 10+ years as part of analyses.*
 
 Use Tim's answers for:
  Abundance of urban male mosquitoes by green infrastructure types: implications for landscape design and vector management  -- Except, I think that it studied habitat (green roof) versus multiple ESPs since its control of mosquitoes VIA green roof. 
 There are couple other papers still though... there were two cases where we had different # of years, so I feel like we need to check that, since that's an objective Q. 
+> *CTW took care of final two papers on 8/2/20.. settled on a mix of Tim and Laura's answers depending on the question (skimmed papers in question)*
+
+8/2/20, CTW reviewed outstanding corrections for KCG (handful of missing other drivers) and KCG/TK double review papers (only 3) to finish outstanding corrections from the whole dataset. Can move on with finalizing dataset now for GV and AK.
